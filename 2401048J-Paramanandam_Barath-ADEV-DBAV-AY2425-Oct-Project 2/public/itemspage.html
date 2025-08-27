@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vending Machine Items</title>
+    <link rel="stylesheet" href="/css/itemstyles.css">
+</head>
+<body>
+    <header>
+        <div class ="logo">Vending Machine Management</div>
+        <nav>
+            <a href="website.html"><b>Home</b></a>
+        </nav>
+    </header>
+    
+    
+    <section class="add-item-form-container">
+        <form id="add-item-form">
+            <input type="text" id="new-item-name" placeholder="Item Name" required>
+            <input type="number" id="new-item-cost" placeholder="Cost" step="0.01" required>
+            <input type="text" id="new-item-image" placeholder="URL: images/ItemName.png" required>
+            <input type="number" id="new-item-quantity" placeholder="Quantity" required>
+            <select id="new-item-availability" required>
+                <option value="1">Available</option>
+                <option value="0">Unavailable</option>
+            </select>
+            <button type="submit">Add Item</button>
+        </form>
+    </section>
+
+    <main>
+        <div class="container">
+            <div id="vending-machine-items" class="item-container">
+                <!-- Items will be dynamically added here -->
+            </div>
+        </div>
+    </main>
+
+    <footer>
+
+    </footer>
+
+    <script src="/js/item.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusVend</title>
+    <link rel="stylesheet" href="/css/searchstyles.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo">CampusVend</div>
+    </div>
+    <div class="hero">
+        <h1>Find the perfect vending machine.</h1>
+        <div class="search-bar">
+            <input type="text" id="itemName" placeholder="Search by item name">
+            <select id="school">
+                <option value="">Select School</option>
+            </select>
+            <select id="block">
+                <option value="">Select Block</option>
+            </select>
+            <select id="paymentMethod">
+                <option value="">Select Payment Method</option>
+            </select>
+            <select id="availability">
+                <option value="">Select Availability</option>
+            </select>
+            <button id="searchButton">Search</button>
+        </div>
+        <div id="results"></div>        
+        <b>Discover vending machines across the TP campus.</b>
+        <div class="footer-buttons">
+           <a href="website.html" id="adminToolsLink">
+              <button class="admin-tools"><b>Admin tools</b></button>
+           </a>
+        </div>
+    </div>
+    <footer>
+        
+    </footer>
+
+    <script src="/js/search.js"></script>
+</body>
+</html>
